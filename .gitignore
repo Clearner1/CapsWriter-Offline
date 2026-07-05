@@ -188,3 +188,6 @@ release
 *.exe
 
 models/**/*.cfg
+
+# 下载文件夹 (gui_transcriber.py 下载的音视频及字幕缓存)
+download/
